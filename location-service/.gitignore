@@ -1,0 +1,11 @@
+
+# Environment variables
+.env
+*.env
+
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
